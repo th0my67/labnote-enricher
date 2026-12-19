@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent",
+  "name": "labnote-enricher",
+  "modules": []
+}
